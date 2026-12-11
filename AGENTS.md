@@ -217,7 +217,7 @@ Dev server runs on http://localhost:5173 with `/api` proxied to backend.
 
 ### Docker Development
 
-**IMPORTANT:** Docker services must ONLY be started using the `run.sh` script. Never use `docker-compose up` directly.
+**IMPORTANT:** Docker services must ONLY be started using the `run.sh` script. Never use `docker compose up` directly.
 
 The `run.sh` script:
 - Builds all Docker images
@@ -230,14 +230,14 @@ The `run.sh` script:
 ./run.sh ./backend/config ./backend/data $(id -u) 4000
 
 # Stop services
-docker-compose down
+docker compose down
 
 # View logs
-docker-compose logs -f
+docker compose logs -f
 
 # View logs for specific service
-docker-compose logs -f backend
-docker-compose logs -f client
+docker compose logs -f backend
+docker compose logs -f client
 ```
 
 Access via http://localhost:4000 (or custom `GATEWAY_PORT`)

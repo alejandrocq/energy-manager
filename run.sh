@@ -18,4 +18,4 @@ echo "USER_ID: $USER_ID"
 echo "GATEWAY_PORT: $GATEWAY_PORT"
 
 # bring up the containers with mapped UID/GID and configurable ports
-docker-compose up -d --build
+docker compose up -d --build

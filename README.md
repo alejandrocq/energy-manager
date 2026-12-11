@@ -163,7 +163,7 @@ chmod +x run.sh
 # Access the app at http://localhost:4000
 
 # Stop services
-docker-compose down
+docker compose down
 ```
 
 Parameters for `run.sh`:

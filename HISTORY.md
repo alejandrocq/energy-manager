@@ -399,3 +399,19 @@ This file documents significant changes, fixes, and improvements to the Energy M
 **Impact:**
 - Backend: 403 errors now properly recovered by full client recreation
 - Simpler code with single initialization path
+
+---
+
+## 2026-12-11 - Use Docker Compose v2 command in run.sh
+
+**Problem:**
+- `run.sh` called the legacy standalone `docker-compose` binary (Compose v1, end-of-life since 2023)
+- Servers with only the Compose v2 plugin failed with `docker-compose: command not found`
+
+**Solution:**
+- Switched `run.sh` to `docker compose up -d --build`
+- Updated README.md and AGENTS.md commands to `docker compose`
+
+**Impact:**
+- Deployment: requires the Docker Compose v2 plugin (`docker compose`)
+- No changes to `docker-compose.yml`
